@@ -1,0 +1,26 @@
+name: farmguard_admin
+description: FarmGuard KH admin dashboard (Flutter web) - risk overview, farmer report moderation, back-test.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.6.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  get: ^4.7.3
+  dio: ^5.7.0
+  flutter_secure_storage: ^9.2.4
+  google_fonts: ^8.0.1
+  intl: ^0.20.2
+  fl_chart: ^0.70.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
